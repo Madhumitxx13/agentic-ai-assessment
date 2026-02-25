@@ -1,0 +1,2 @@
+﻿src/api.ts(6,30): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/api.ts(7,29): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
